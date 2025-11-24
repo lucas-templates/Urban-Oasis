@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+  <!-- Background -->
+  <rect width="100" height="100" fill="#4CAF50" rx="10"/>
+  
+  <!-- Vertical garden structure - main leaves -->
+  <path d="M30 80 L35 50 L40 60 L45 40 L50 70 L55 45 L60 55 L65 35 L70 65" 
+        stroke="#ffffff" 
+        stroke-width="3" 
+        fill="none" 
+        stroke-linecap="round"/>
+  
+  <!-- Decorative flowers/accents -->
+  <circle cx="35" cy="50" r="4" fill="#EC407A"/>
+  <circle cx="50" cy="70" r="4" fill="#9C27B0"/>
+  <circle cx="65" cy="35" r="4" fill="#EC407A"/>
+  
+  <!-- Additional small leaves -->
+  <path d="M25 75 L27 65 L29 70" 
+        stroke="#ffffff" 
+        stroke-width="2" 
+        fill="none" 
+        stroke-linecap="round"/>
+  <path d="M75 60 L77 50 L79 55" 
+        stroke="#ffffff" 
+        stroke-width="2" 
+        fill="none" 
+        stroke-linecap="round"/>
+  
+  <!-- Base/pot -->
+  <rect x="20" y="80" width="60" height="15" fill="#37474F" rx="3"/>
+</svg>
+
